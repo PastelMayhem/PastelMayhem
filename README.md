@@ -43,14 +43,12 @@ etc .
 [gunslol](https://guns.lol/appleqk)
 
 <details>
- <summary>art I hate(love)</summary>
+<summary><img src="tumblr_91b4a30dd80c88cf7d140fc32d42419c_6d4a3d99_75.gif" alt="Description" width="15" height="15">
+ $\color{#FFF444}{\text{Art I loves}}$ </summary>
 
- ![image alt](connie.jpeg)
-
-
-
- </details>
-  
+![image alt](partyanimal.jpeg)
+ 
+</details>
 
                  
 
