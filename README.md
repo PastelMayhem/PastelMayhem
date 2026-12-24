@@ -45,7 +45,7 @@ etc .
 <details>
  <summary>art I hate(love)</summary>
 
- ![image](connie.jpeg)
+ ![image alt](connie.jpeg)
 
 
 
