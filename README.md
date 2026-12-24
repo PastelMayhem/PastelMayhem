@@ -18,7 +18,7 @@
 
 <details>
 <summary><img src="tumblr_91b4a30dd80c88cf7d140fc32d42419c_6d4a3d99_75.gif" alt="Description" width="15" height="15">
- $\color{#FFDE92}{\text{dni}}$ </summary>
+ $\color{#FFB1EE}{\text{dni}}$ </summary>
 
 ---
 Proshippers .
@@ -35,7 +35,7 @@ etc .
 
 
 
-[![Hits](https://hits.sh/github.com/Chemicalshot.svg?style=flat-square&label=Paleontologists&color=ffc955&labelColor=fa6c48)](https://hits.sh/github.com/Chemicalshot/)
+[![Hits](https://hits.sh/github.com/Chemicalshot.svg?style=flat-square&label=Party%20people&color=ff4fd9&labelColor=FFF444)](https://hits.sh/github.com/Chemicalshot/)
 
 
 
