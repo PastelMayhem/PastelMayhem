@@ -39,23 +39,12 @@ etc .
 
 
 
-  [ata](https://whalerus.atabook.org) +
+  
 [gunslol](https://guns.lol/appleqk)
 
                  
-<details>
-<summary>Drawings</summary>
-
-![image alt](Untitled79_20261203174010.png)
-
-</details>
-
-⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
 
-art by : @sammy from Pinterest!
-
-                 
 
 
 
