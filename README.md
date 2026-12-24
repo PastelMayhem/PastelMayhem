@@ -42,6 +42,12 @@ etc .
   
 [gunslol](https://guns.lol/appleqk)
 
+<details>
+ <summary>art I hate(love)</summary>
+
+ </details>
+  
+
                  
 
 
