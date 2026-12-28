@@ -49,11 +49,14 @@ etc .
 ![image alt](partyanimal.jpeg)
  
 </details>
-<summary></summary>
 
-please inform me if someone has a skin alsmo similar to mine so I could immediately block them, I'm online whenever I want to be online. I'll be always beside spawn so freely tell me if there's any person who copies or color pick my skins!
+
 
 <details>
+ <summary></summary>
+
+ please inform me if someone has a skin alsmo similar to mine so I could immediately block them, I'm online whenever I want to be online. I'll be always beside spawn so freely tell me if there's any person who copies or color pick my skins!
+ 
  
 
 </details>
