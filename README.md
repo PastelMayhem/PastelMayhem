@@ -7,8 +7,8 @@
 
 
 
-
 ![image alt](Untitled84_20261224134003.png)
+     
 
 
 <img src="245.gif" alt="Description" width="15" height="15">
@@ -39,8 +39,8 @@ etc .
 
 
 
-[straw](https://yatttaaacandie.straw.page)  
-[gunslol](https://guns.lol/appleqk)
+  
+[gunslol](https://guns.lol/appleqk) + [straw](https://yatttaaacandie.straw.page)
 
 <details>
 <summary><img src="tumblr_91b4a30dd80c88cf7d140fc32d42419c_6d4a3d99_75.gif" alt="Description" width="15" height="15">
