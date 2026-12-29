@@ -39,7 +39,7 @@ etc .
 
 
 
-  
+[straw](https://yatttaaacandie.straw.page)  
 [gunslol](https://guns.lol/appleqk)
 
 <details>
